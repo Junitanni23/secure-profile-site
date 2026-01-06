@@ -1,0 +1,61 @@
+/* Generel styling */
+body {
+  font-family: Verdana, sans-serif;
+  background-color: #f4f4f9;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Container til forms - starter i toppen */
+form {
+  background-color: #fff;
+  max-width: 400px;
+  margin: 20px auto 0 auto; /* 20px fra toppen */
+  padding: 20px;
+  border: 1px solid #ccc; /* skarpe kanter */
+  border-radius: 0; /* skarpe hjørner */
+}
+
+/* Input felter */
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 15px 0;
+  border: 1px solid #ccc;
+  border-radius: 0; /* skarpe hjørner */
+  box-sizing: border-box;
+}
+
+/* Knapper */
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #4CAF50;
+  color: white;
+  font-size: 16px;
+  border: 1px solid #4CAF50; /* skarpe kanter */
+  border-radius: 0; /* skarpe hjørner */
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+/* Overskrifter */
+h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  margin-top: 0; /* starter tæt på toppen */
+}
+
+/* Links */
+a {
+  color: #4CAF50;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
