@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h2>Velkommen til dit dashboard</h2>
+
+  <!-- Adgangsnøgle-boks -->
+  <div class="access-box">
+    Din adgangsnøgle: <span id="accessKey">A9F3-K2LM-X7Q</span>
+  </div>
+
+  <!-- Formular til at se andres profiler -->
+  <form method="POST" action="/view-profile">
+    <input name="accessKey" placeholder="Indtast adgangsnøgle" required>
+    <button>Se profil</button>
+  </form>
+
+</body>
+</html>
